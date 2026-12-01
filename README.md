@@ -82,6 +82,6 @@ src/lib/                     config, types, hooks, formatting, chimes
 src/features/customer/       menu, cart, payment modal, slip, live status
 src/features/staff/          login, admin, chef KDS, receptionist desk, menu manager
 src/components/              icons, toasts, shared UI
-src/styles/                  customer.css · staff.css  (+ app/globals.css tokens)
+styles/                  customer.css · staff.css  (+ app/globals.css tokens)
 public/menu, public/img      dish & hero photography
 ```
