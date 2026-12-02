@@ -4,8 +4,8 @@ import type { ReactNode } from "react";
 import { ToastProvider } from "@/components/ToastProvider";
 import { config } from "@/lib/config";
 import "./globals.css";
-import "../../styles/customer.css";
-import "../../styles/staff.css";
+import "../styles/customer.css";
+import "../styles/staff.css";
 
 const sans = Inter({
   subsets: ["latin"],
